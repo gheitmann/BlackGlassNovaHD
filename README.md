@@ -47,3 +47,9 @@ Licence and attribution: see `NOTICE.md`.
 MediaPortal Configuration -> Extensions -> **File -> Install package** ->
 `BlackGlassNovaHD-1.5.0.999-MP139.mpe1`, then select Black Glass Nova HD in the
 skin settings.
+
+## MyFilms skin interface version header (1.5.1.0)
+
+`MyFilms.xml` now carries the `<controls><settings><skininterfaceversion>` block (version 1.0) that the MyFilms plugin reads on every skin change. Without it the plugin shows the "Your MyFilms skin should be updated ... Required Version 'V1.0'" dialog.
+
+Package 1.5.1.0 rebuilt with the replaced layout member; bytes otherwise identical to the previous package.
