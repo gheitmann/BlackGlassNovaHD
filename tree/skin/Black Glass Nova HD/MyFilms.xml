@@ -9,6 +9,16 @@
 	<animation effect="fade" time="250">WindowOpen</animation>
 	<animation effect="fade" time="250">WindowClose</animation>
 	<controls>
+		<settings>
+			<skininterfaceversion>
+				<version>
+					<major>1</major>
+					<minor>0</minor>
+					<build>0</build>
+					<revision>0</revision>
+				</version>
+			</skininterfaceversion>
+		</settings>
 		<import>common.window.xml</import>
 		<control>
 			<type>label</type>
