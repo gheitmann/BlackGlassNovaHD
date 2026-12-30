@@ -43,7 +43,7 @@
 		<control>
 			<description>Movie Backdrop (Fan Art) - Plug-in sets to invisible, if no art.</description>
 			<type>image</type>
-			<id>0</id>
+			<id>50</id>
 			<posX>0</posX>
 			<posY>0</posY>
 			<width>1920</width>
