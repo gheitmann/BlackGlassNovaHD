@@ -15,8 +15,8 @@ MediaPortal 1.39, x86 and x64.
 
 | Item | Value |
 |---|---|
-| Version | 1.5.0.999 (port) |
-| Package | `BlackGlassNovaHD-1.5.0.999-MP139.mpe1`, 68,563,442 bytes, 2,115 files |
+| Version | 1.5.1.0 (port) |
+| Package | `BlackGlassNovaHD-1.5.1.0-MP139.mpe1`, 68,563,861 bytes, 2,115 files |
 | Resolution | 1920x1080 original layout |
 | Static audit | 407 XML files, 0 parse errors, 0 missing includes |
 | Client test | x64 and x86: `Main: Skin is Black Glass Nova HD using theme Skin default`; Basic Home renders the menu tiles, clock/date and weather |
