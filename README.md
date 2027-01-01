@@ -1,5 +1,13 @@
 # Black Glass Nova HD for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://github.com/Tgxcorporation/blackglass
+- Original author(s): Tgx
+- Licence: No licence file in the upstream repository; all rights remain with the author.
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Unofficial port of the **Black Glass Nova HD** skin (upstream 1.5.0 by Tgx) to
 MediaPortal 1.39, x86 and x64.
 
